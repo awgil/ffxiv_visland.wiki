@@ -1,6 +1,6 @@
 ## Spearfishing
 
-**[AutoHook](https://github.com/InitialDet/AutoHook)Required For All Routes**
+**[AutoHook](https://github.com/InitialDet/AutoHook) Required For All Routes**
 
 Verdigris Guppy Ice Crystals Clusters Earthbreak Aethersand 
 
