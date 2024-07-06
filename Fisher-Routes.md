@@ -2,7 +2,7 @@
 
 **[AutoHook](https://github.com/InitialDet/AutoHook)   Required For All Routes**
 
-# Dawntrail 
+# Dawntrail Sands
 
 ## Yak T'el
 
@@ -13,6 +13,17 @@ Speed -> Faster
 Shadow size -> Small  
 ```
 H4sIAAAAAAAACu2VUU/bMBDHv0p0z8FKYie284ZgTNXUrayTuoF4MKshlhK7iy9DqOt3xylmgJgmhLqXqW9354vzv1/+uqzho+o01DAf7LVpMTnU2OjeK7tMfiWh2BpMZr3xHaTwvnfDKvSeGN8Yex0qC3W7csaih/p8DTPnDRpnoV7DV6gLzgjLKp7CN6gPWEmyFM5CJKqCVKyUm5A6qyfHUIeTz2pphnBPMbZN3U/daYtQ5ynMFDZXxi6hvlKt1ylMLOpefceFwebT+DhlkvHn9TgWat0FqcmNCkc+KPaNu3noC1L9i0u3+sNb33UOH7RNUHcxPNx2xOR00B6fxnP9Y5tM3WUsz9GtjpxdRjCh8sG07ZEbxuHGsd2AOoqN8hbKjECxH4KsMTlx/fMrxuIX0+lpaMs26R/IC8KpfEleViSjrNyT/yv56Ig3oWe5IJUs6D36siC5LO7hy7wkUlCxW/hib/tH9pSTUhTyCftcRufz0fkl38P/d87PKBG0zCP9/NH5YRWRQjC2W/jhy+4XfmRPK04qKn6jj/ueU0oyznf8p/3vwL/e9RebO/mdUFkxCQAA
+```
+
+## Shaaloani
+
+### Longnose Gar
+Desynth into -> Mythbrine Aethersand
+Coords -> X: 31.9, Y: 11.3  
+Speed -> Very fast  
+Shadow size -> Large  
+```
+H4sIAAAAAAAACu2WXW/TMBSG/0rl62D5O3HupsGmCgqDIZUPceFRb7HU2CV2mKbS/85J55ZOA4mh3pFc+ZycHL3n0dHrrNFr01pUo1fB3/gQ7eTcdJMfk9ldaq465+3kxKbGdtH4BSrQeRf6FVSfudg4fwOZublbBedTRPXnNboI0SUXPKrX6AOqhdCYE8YK9BHVzyqKhaKMF+gTRJJQzDnfQBS8nT5HNSnQO7NwPbRiGIJZ+G5b6xOEBbowqbl2IKK+NstoCzT1yXbma5q71LwZPudCS/kwn2dL1ragdnJr4FUE0bEJt7s6UBsfNd2OQAv0og1pp22abJuPJ9uKHLztbUyH50v7bRvMwlVOX6awOg1+kdlA5qVbLk9DPww3jB36ZLPYLG9uXPqla4jOQvewx5B871o7gzqyKR7T5xzLSt7DL0tMeUnZPXyhOS65Yk+nn7p+hP8X8KXUWFEp9vSVJKXI9AXBTKjjrj70Hld/Tx+AS1LRTF9grggtM30uMAWrOOruj/QPd1+xwWwyfI6pUJpm1+cKLgH+h93nT4dPfuv4/43HS0WwLPXO5CXWUqts8lJrzGRFj7rocHuPNrOnLxSuVJXhK8wpY7tF1+AyJT2ux4/wD39vKo4FPDzjp5hQOvwBbvGzCouK6NFo/slovmx+AorIW6oZDAAA
 ```
 
 # Unorganized at this second
