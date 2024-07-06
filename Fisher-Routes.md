@@ -2,6 +2,19 @@
 
 **[AutoHook](https://github.com/InitialDet/AutoHook)   Required For All Routes**
 
+# Dawntrail 
+
+## Yak T'el
+
+### Sunlit Prism
+Desynth into -> Sungilt Aethersand
+Coords -> X: 28.8, Y: 4.7
+Speed -> Faster
+Shadow size -> Small
+```
+H4sIAAAAAAAACu2VXWvbMBSG/0o5156wLdmSfBeydYSRNmsKaTt2oS1qLYilzJJbRsh/73GqNgktY4z0ZuTufPn41eMXeQVnqtFQwbSzd2YRTgY61Lr1ys4hgc+t65bYPDW+NvYOKzP1e+mMDR6qbyuYOG+CcRaqFVxBlXNGWFryBK6h+sAKkiZwg5Eoc1KyQq4xdVaPPkKFnQs1Nx3uyfuxsbvXjbYBqiyBiQr1rUEF1a1aeJ3AyAbdqp9hZkJ93j9OmWR8vx7PEbRuUOrJg8KWR8W+dg/PcyjVv1q60Y9v/dS48KxtFHQTw8FmIiZfO+3DbjzVvzbJ2P2I5Wlwy6Gz8wgGK1/MYjF0XX+4/tiuCzqKjfJmyvRAQ9uhrD45de3+ir54aRo9xrF0nbxBXhBO5WvysiQpZcWR/B/JR0f8E3qWCVLKnD6hL3KSyfwJvswKIgUVh4UvjrbfsqecFCKXO+wzGZ3Pe+cX/Aj//ZyfUiJokUX62db5eBWRXDB2WPj4ZY8XfmRPS05KKl7Qx/ueU0pSzg/8p/3vwP+967+vHwGt6ZDxIgkAAA== 
+```
+
 Verdigris Guppy Ice Crystals Clusters Earthbreak Aethersand 
 
 Camp Bronze Lake (??,??)
