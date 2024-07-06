@@ -1,3 +1,13 @@
+# Miner Visland Routes
+
+## Urqopacha  
+## Kozama'uka  
+## Yak T'ei  
+## Shaaloani  
+## Heritage Found  
+## Unlost World  
+
+# Achievements 
 [Achievement: "Mining Your Own Business: La Noscea III]
 
 Earth Crystals
