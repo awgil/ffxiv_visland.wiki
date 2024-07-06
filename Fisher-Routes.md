@@ -17,8 +17,8 @@ H4sIAAAAAAAACu2VUU/bMBDHv0p0z8FKYie284ZgTNXUrayTuoF4MKshlhK7iy9DqOt3xylmgJgmhLqX
 
 ## Shaaloani
 
-### Longnose Gar
-Desynth into -> Mythbrine Aethersand
+### Longnose Gar  
+Desynth into -> Mythbrine Aethersand  
 Coords -> X: 31.9, Y: 11.3  
 Speed -> Very fast  
 Shadow size -> Large  
