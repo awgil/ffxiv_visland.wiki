@@ -1,7 +1,8 @@
 Times of last updated are in DD.MM.YY
 
+To use these routes you need to enable the following in the Pandora plugin:
+
 -> Pandora Auto-interact with Gathering nodes  
-& 
 -> Pandora Quick Gather: Remember item between nodes.  
 
 # Dawntrail Botanist Routes  
