@@ -1,3 +1,5 @@
+Times of last updated are in DD.MM.YY
+
 # Dawntrail Botanist Routes  
 
 ## Urqopacha  
