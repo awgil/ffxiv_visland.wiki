@@ -1,6 +1,8 @@
 Times of last updated are in DD.MM.YY
 
-Pandora Auto-interact with Gathering nodes + Pandora Quick Gather: Remember item between nodes.
+-> Pandora Auto-interact with Gathering nodes  
+& 
+-> Pandora Quick Gather: Remember item between nodes.  
 
 # Dawntrail Botanist Routes  
 
