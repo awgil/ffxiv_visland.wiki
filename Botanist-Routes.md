@@ -1,5 +1,7 @@
 Times of last updated are in DD.MM.YY
 
+Pandora Auto-interact with Gathering nodes + Pandora Quick Gather: Remember item between nodes.
+
 # Dawntrail Botanist Routes  
 
 ## Urqopacha  
@@ -145,13 +147,11 @@ H4sIAAAAAAAACu2YW1PUMBTHvwqT5xqSnFz75gAqoyiCM3gZHyob3A677bqbwjA7fHdPeuGyLgpSfaFv
 ## Thavnair
 
 ### Palm Syrup | Palm Log | Coconut
-Last Updated: 7.8.24
+Last Updated: 7.8.24 (at like... 12 in the morning for me - Ice)
 X:16.1, Y:20.6
 
-Pandora Auto-interact with Gathering nodes + Pandora Quick Gather: Remember item between nodes.
-
 ```
-H4sIAAAAAAAACu2WXW/TMBSG/8rk6+D5+yN3qAxUQWGsSN1AXITVo5GauCQOaKr633dSpxObVghQTWjKnY/rOuf40Xves0Zvs8KhFJ1my+Joel01q+M3/uvxyF/6sgkoQa8q36zgwMkMgll2vfJ5GWqUflqjU1/nIfclStfoHKXPmNKYKK5Ngi5QygVmljLJEvQRfhQcGyWVVRuIfenGL1BqpU7QWTbPG7iQYZKgif/uClcGlNIEcgqLq7ycozRUjUvQuAyuyi7DLA+Ld+3/ObdG3d3vyimy0FTuKFTOQdr1wv/YHYJ86/sXbmuAr58UPmwTg/U4uKJbPt+e6IL3javDz+up+7YNJv5Ltz0NfjXy5bx7HNh5nS+XI9+0dUF05pvgukQhu9EiCyNfFFlbKerSnWV5uM2zDV766u6d7eaHvHATOAbPTDbJA0S0wFYaEYFIDISEjjw4xcZypnviID1x6L/CcZUt6/s86P/Io0v0t0D20CCYcE53NAznykYazGKipTADjUejQYXBWkkTu5UgmBndti7AwTDThhgqDtyr5NMWR99mRQR7EIjkmCuAEPWhsVTMqGgfFFgxabXsSYT1JAKdcSCyn4hg2DLw7FuJEKU0jxqh2BLDNT1wy3riGvnHltUOWEArKsRiLaGBRRytgQwoHs/LYdZlTHUoaMuF2G62ooxjyYXhh551QXmDNvYOVwIbQdmOB5dk5x1gHgYm0wOrAy4fYOyDYcC9GYlODs8vqRTRNigB3+BKH9jHB2X8qlUZzHlEAZYhROuxWxQMS6P6DrkDij8ZchWTm8+bG+w7GQJfEQAA
+H4sIAAAAAAAACu2YXW/TMBSG/8rk68zzt49zh8pAExTGhjQ+xEVYPRrRxCV1mKZq/52TOt0HWnuVcUPuYtc9Ofaj97zHWZN3ReVJTk6LRXVwftO0y6O34cfRJFyGuo0kI6+b0C5xwXE9uy4WP32DcxfFzTKUdVyR/OuanIZVGctQk3xNPpH8UGhNHUgnMvKZ5MJQKQCYycgXknMmqWFM81schtqfvCS50zYjZ8WsbDEepywj0/DbV76OOMwwszi/KusZyWPT+oyc1NE3xWW8KOP8ffd/9niu3xCmuZqH6+0vmB9GvyoWqwchNknjK46rEP02VPRV//his6IffGj9Kj58Pve/NoNp+N5Pn8ewnIR61p8GzrwpF4tJaLud4OgstNHfpzeZF3ESqqro9rbN96Io432i3ehVaB4H7SY/lpWf4jp2mz0BwJgNANgA4JYycFzIBEBIyh0YbnYREI8JsIcE/jq/OwQSXyafxFAVsW38QWy8/5+JWEVBcbEFIjUzIvHgQMGBHZoGRh9p7NQHUCkTC0etUqD74iSoBqNGZfxDZYClWjCbaADVXKu+UjFOnTSDK2OsU3tooHVzySE5h3RUCeAuWfehcJ06jIHRu5/TKRhlUvIEQFOQ0ri782dWKxhaEBhitIo9xu00qC0OYayyCYfkaNxSDF6fRhz7OltLjZJ9edKoB+xlEw6lqHLOuqFxYPEb1bEDB0ccUvOu2Ux2YUHIvpfSVFpQMJrFM5oFVygHrVMrqzjerNXWrNFFlHFo3oPbBfIdBbELiBbUOtW7NyAczlJ9EoxK5qwemgY600hjpzwEBdMZapIHEzKpQ6B1K8EG/wQySmNfrcIPgbaz0w4Go9oAT50U9rXdLWMsVM917f52+weaHd8F5xUAAA==
 ```
 
 # ARR 
