@@ -173,15 +173,7 @@ H4sIAAAAAAAACu2YXW/TMBSG/8rk68zzt49zh8pAExTGhjQ+xEVYPRrRxCV1mKZq/52TOt0HWnuVcUPu
 
 # ARR 
 
-## Eastern La Noscea
-
-### Dragon Pepper
-X: 26.6, Y: 30.1
-```
-H4sIAAAAAAAACu2YTW/UMBCG/0rlczSKP8Ye54a2gFaoUCjS8iEOYevtRtqNQ+IUoVX/O87GLZQuh6LtidwyI8ca+/H7jpMde11uHSvYaVte+frcNY1rWcZetr5vYnrWlqvg2otlWzUxvSh/NL6qQ8eKzzt27rsqVL5mxY59YIUwGlCgyNhHVkgFJISljH1ihUILWpG+iZGv3fyUFXnG3pWXVR9nEhCDM3/ttq4OMczYeRnWq6q+ZMWq3HQuY/M6FlEuw6IK6zfD6zKX0t7Pp4Vs+m59cu2uXCiH2k6aMizXsfRu7b/fDo/57sHc+4XwjD3f+nBb4jy4bXp8th+Rgre968Lvzxfu2z44819T+iL4Zubry7RDMfOq2mxmvh/WOKze98GlmlN5i7IKv+oaohe+vT/HkHxfbd1ZHJffZA8ZKAROudwzUByUMQmBMsA5V49HENr+LwTUsEMTgT8IyBwoV6MKFAGRvkWgEYwx/KgqmBgcUoGUYO9UQCByq1RiwEELYSYZPLURCQKMnn8nA43ajghEHuFwfkwnkmZyogMIEBDliADjxgoyYkTAEciYI/fjicHhfixzrkcZKBAokScZSCBL/9CQJwaPtCJEyHMkPkIwIDWilUkJOSDJwxDk473o8I3o/7l+6nhwiVLj1dHnrdL7jZakIbYAPO5xj942XUAfHHcNwup02gmssOkCKoni2T9u450IHFKBBIUmEYitViHhSMByECQmFTy9E5ECrlCNPyPiJ0D8JhidSMU2bLS108+I4zL4cvMTqpJE9E0SAAA=
-```
-
-### All shards and crystals without mounts (change `movement mode` for mount usage). Sorted to be started immediately after arriving at the nearest aetheryte; no need to move there yourself. Vnavmesh is enabled and necessary for these routes.
+## All shards and crystals without mounts (change `movement mode` for mount usage). Sorted to be started immediately after arriving at the nearest aetheryte; no need to move there yourself. Vnavmesh is enabled and necessary for these routes.
 Last updated: July 10th, 2024 by Rakmarok
 
 ### Middle La Noscea | Fire Shard/Crystal
@@ -212,6 +204,14 @@ H4sIAAAAAAAACu2YS2/TQBDHv0q052jY98O3KlBUQaGklcpDHBayrS3F3uKsQVXJd2ccb0srNZysXPDN
 ### Eastern La Noscea | Water Shard/Crystal
 ```
 H4sIAAAAAAAACu2Yy27bMBBFf0XgWmD5fmgXuElhtE5Tp4D7QBdszNQCLNGVqBZB6n/PSGLSBIV3rlfaaSiKGurg3hnqHl26yqMCnbs2+qbO3rnsMrQ33mV/spWDoex645r1q1lz10a3RTl604RuB0+cLZcv72UXrqnK+gfMWbm7XSjr2KLi6z26Cm0Zy1Cj4h59QgUXBAtKTY4+Q8CwsIpD8AUV0hrMpBR7iELt569RQbnO0dKtyw7WYpjkaBF++crXERUQXLm4uS3rNSpi0/kczWtI2d3EVRk37/vnOeFSvBxPO65c7BqfxcZ7yLjdhN+PkyBVeNmt27bPVhzypzk6r0IcMoO3z6Ov0uXZMCMFHzrfxufX1/7nECzC9zR8HcNuFup1+jAw8rbcbmehSxtbhi76lCmkN9u4OAtV5fqtopTvypXxb6J9dBGal4v2gx/Lyi9gHtnn/7KQBBOj1ciCYE2V4IkF71nIicXJWCiOuZV2YMEsFoQp8cSC20kWp0MhFFZKjqqQWAil1EBCwQ1DND+yKkByk0MdQqGx5EyMLDimRhs5spAKE2WO7VATi8OygAphtaKPulDgVvyJBXw8NrE4lUUxy7A1hg0soKOCUm2SR3EBujh2tQDNTRZ1QBaEQ0M7kuAGG0YpHUkwDtXi6P3shOKwQxGDCSGJhcaCQVeVWFCsKNMTi5M5lOZYQ/keHQoaKin64tr3s0Zhy6Q5Mguwv8miDrBQAhsuEwuDLaEinS207FmoicXJdGEonLPpeM4TEnMOf0MSCwFnDTuh+D8ovu0fAFQPUsbvEgAA
+```
+
+## Eastern La Noscea
+
+### Dragon Pepper
+X: 26.6, Y: 30.1
+```
+H4sIAAAAAAAACu2YTW/UMBCG/0rlczSKP8Ye54a2gFaoUCjS8iEOYevtRtqNQ+IUoVX/O87GLZQuh6LtidwyI8ca+/H7jpMde11uHSvYaVte+frcNY1rWcZetr5vYnrWlqvg2otlWzUxvSh/NL6qQ8eKzzt27rsqVL5mxY59YIUwGlCgyNhHVkgFJISljH1ihUILWpG+iZGv3fyUFXnG3pWXVR9nEhCDM3/ttq4OMczYeRnWq6q+ZMWq3HQuY/M6FlEuw6IK6zfD6zKX0t7Pp4Vs+m59cu2uXCiH2k6aMizXsfRu7b/fDo/57sHc+4XwjD3f+nBb4jy4bXp8th+Rgre968Lvzxfu2z44819T+iL4Zubry7RDMfOq2mxmvh/WOKze98GlmlN5i7IKv+oaohe+vT/HkHxfbd1ZHJffZA8ZKAROudwzUByUMQmBMsA5V49HENr+LwTUsEMTgT8IyBwoV6MKFAGRvkWgEYwx/KgqmBgcUoGUYO9UQCByq1RiwEELYSYZPLURCQKMnn8nA43ajghEHuFwfkwnkmZyogMIEBDliADjxgoyYkTAEciYI/fjicHhfixzrkcZKBAokScZSCBL/9CQJwaPtCJEyHMkPkIwIDWilUkJOSDJwxDk473o8I3o/7l+6nhwiVLj1dHnrdL7jZakIbYAPO5xj942XUAfHHcNwup02gmssOkCKoni2T9u450IHFKBBIUmEYitViHhSMByECQmFTy9E5ECrlCNPyPiJ0D8JhidSMU2bLS108+I4zL4cvMTqpJE9E0SAAA=
 ```
 
 # Unsorted
