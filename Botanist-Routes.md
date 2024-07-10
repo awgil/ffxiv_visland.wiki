@@ -181,7 +181,7 @@ X: 26.6, Y: 30.1
 H4sIAAAAAAAACu2YTW/UMBCG/0rlczSKP8Ye54a2gFaoUCjS8iEOYevtRtqNQ+IUoVX/O87GLZQuh6LtidwyI8ca+/H7jpMde11uHSvYaVte+frcNY1rWcZetr5vYnrWlqvg2otlWzUxvSh/NL6qQ8eKzzt27rsqVL5mxY59YIUwGlCgyNhHVkgFJISljH1ihUILWpG+iZGv3fyUFXnG3pWXVR9nEhCDM3/ttq4OMczYeRnWq6q+ZMWq3HQuY/M6FlEuw6IK6zfD6zKX0t7Pp4Vs+m59cu2uXCiH2k6aMizXsfRu7b/fDo/57sHc+4XwjD3f+nBb4jy4bXp8th+Rgre968Lvzxfu2z44819T+iL4Zubry7RDMfOq2mxmvh/WOKze98GlmlN5i7IKv+oaohe+vT/HkHxfbd1ZHJffZA8ZKAROudwzUByUMQmBMsA5V49HENr+LwTUsEMTgT8IyBwoV6MKFAGRvkWgEYwx/KgqmBgcUoGUYO9UQCByq1RiwEELYSYZPLURCQKMnn8nA43ajghEHuFwfkwnkmZyogMIEBDliADjxgoyYkTAEciYI/fjicHhfixzrkcZKBAokScZSCBL/9CQJwaPtCJEyHMkPkIwIDWilUkJOSDJwxDk473o8I3o/7l+6nhwiVLj1dHnrdL7jZakIbYAPO5xj942XUAfHHcNwup02gmssOkCKoni2T9u450IHFKBBIUmEYitViHhSMByECQmFTy9E5ECrlCNPyPiJ0D8JhidSMU2bLS108+I4zL4cvMTqpJE9E0SAAA=
 ```
 
-## All Shards and Crystals without mounts (change `movement mode` for mount usage). Sorted to be started immediately after arriving at the nearest Aetheryte; no need to move there yourself. Vnavmesh is enabled and necessary for these routes.
+### All shards and crystals without mounts (change `movement mode` for mount usage). Sorted to be started immediately after arriving at the nearest aetheryte; no need to move there yourself. Vnavmesh is enabled and necessary for these routes.
 Last updated: July 10th, 2024 by Rakmarok
 
 ### Middle La Noscea | Fire Shard/Crystal
