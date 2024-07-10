@@ -5,7 +5,7 @@ https://puni.sh/api/repository/veyn
 
 **THE SIDEBAR HAS A QUICK LINK TO ALL THESE BELOW**
 
-Dawntrail Routes are inside Botanist and Miner Routes  
+Dawntrail Routes are inside Botanist, Fisher and Miner Routes. 
 
 [Botanist Achievements](https://github.com/awgil/ffxiv_visland/wiki/Botanist-Achievements)  
 
