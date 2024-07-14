@@ -172,7 +172,7 @@ H4sIAAAAAAAACu2YW2/TMBTHv0rl52DZPr7mDZWBJjQYG6hcxENYPRKRxKV1N02j352TJt1NKysQtAfy
 ## Thavnair
 
 ### Palm Syrup | Palm Log | Coconut
-Last Updated: 7.14.24
+Last Updated: 14.7.24
 X:16.1, Y:20.6
 
 ```
