@@ -5,6 +5,8 @@ To use these routes you need to enable the following in the Pandora plugin:
 -> Pandora Auto-interact with Gathering nodes  
 -> Pandora Quick Gather: Remember item between nodes.  
 
+ALSO NOTE: Pandora can't do collectables, nor is it planned to. You can entirely path to it/use an SND|Lua script to do so. 
+
 # Dawntrail Botanist Routes  
 
 ## Urqopacha  
