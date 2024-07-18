@@ -1,4 +1,4 @@
-Times of last updated are in DD.MM.YY
+Times are in DD.MM.YY
 
 To use these routes you need to enable the following in the Pandora plugin:
 
