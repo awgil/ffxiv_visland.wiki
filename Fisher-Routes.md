@@ -7,6 +7,7 @@
 ## Yak T'el
 
 ### Sunlit Prism  
+Updated on: 21.7.24
 Desynth into -> Sungilt Aethersand  
 Coords -> X: 28.8, Y: 4.7  
 Speed -> Faster  
