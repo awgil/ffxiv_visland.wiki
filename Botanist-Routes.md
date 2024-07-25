@@ -211,9 +211,11 @@ X: 16.4, Y: 36.2
 H4sIAAAAAAAACu2YW2/TMBTHv0rl52DZPr7mDZWBJjQYG6hcxENYPRKRxKV1N02j352TJt1NKysQtAfyFl/qnPx/PTdfkldZ5UlK3s3KrJ6OJrnP4ujHaP/Ej8bzi0XMSpKQF/OwnOGmvXp6npXf/BznJtnFLBR1XJD00yU5DIsiFqEm6SV5T9In3FnKQSmZkA8kdZRLI41NyEeSWgbUGSNghcNQ+/1nOMdx41E2LZZ4HFCWkINw5itfR5LyhBxmMT8t6ilJ43zpE7JfRz/PTuKkiPnr5vfs9lz3TWjlIg/nmxU0D08/zcrFjSPWNuMr9qoQ/eao6Kvu8el6Rzd4s/SLePP52H9fDw7Cl276OIbZONTTTgyceVmU5Tgsmy/B0VFYRn9t3jjP4jhUFUp/be8kK+K1oc3oeZjfPrSZfFtU/gD3sVVyj/4WKFeSr+XnjEoOzqzlN9ZRJqzZpr64rT67qf4d7a7kB2GA34ugXC7y0Zn/6mPWmDeaZfEk/5+5GPQFpfQVFyaka7ngirYO+uYiBi47+YumGpo/ccNFUHDoIy0Xzah1nA9cHieOMaqEUy0XoFIoIVouSlChpBq4PAYXoSw1ghvTgtEUE7qzbYbRUlJQ1ughwf9bABqdodXfUOOgcwwNjgJsV/9XiWRLeYV5pImGQ35/GIvWVDnWlr0cESnNdYdFUMV433XXwGU3d9HYjxhzxcVp00BquAhFrbS2by4YCwd/eZiLwdDFJbRcHBVgFHRZROEK67vuGvxlJ38BAVQZ51owglMwUnaRzCAzEFJvLb2GBv7v8zsITZ1SbUMiBLWY0bvC1wnqQLq+HQPb0CFgPcwFm3Zmndtw0RpM18A7idcsfecRuP9qa7hXuYOFccwWVmywGADZdiOWMazC+u/fBy471V2ON21K5y7ISAFvw5hlTUXG/6hNGbj8Vnr5vPoJVeaeEecXAAA=
 ```
 
-# ARR 
+# A Realm Reborn Botanist Nodes 
 
-## All shards and crystals without mounts (change `movement mode` for mount usage). Sorted to be started immediately after arriving at the nearest aetheryte; no need to move there yourself. Vnavmesh is enabled and necessary for these routes.
+## Elemental Shards and Crystals
+
+### All shards and crystals without mounts (change `movement mode` for mount usage). Sorted to be started immediately after arriving at the nearest aetheryte; no need to move there yourself. Vnavmesh is enabled and necessary for these routes.
 Last updated: July 10th, 2024 by Rakmarok
 
 ### Middle La Noscea | Fire Shard/Crystal
