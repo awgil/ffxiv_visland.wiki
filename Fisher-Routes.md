@@ -7,8 +7,9 @@
 ## Yak T'el
 
 ### Sunlit Prism  
-Updated on: 21.7.24
-Desynth into -> Sungilt Aethersand  
+Updated on: 21.7.24  
+Desynth into -> <img src="https://github.com/user-attachments/assets/8ddba198-4322-4689-ae94-9daa006a1f2b" width="28" height="28"> Sungilt Aethersand
+
 Coords -> X: 28.8, Y: 4.7  
 Speed -> Faster  
 Shadow size -> Small  
@@ -19,7 +20,7 @@ H4sIAAAAAAAACu2WUW/TMBDHv4rlF14yk8ROYudt6hiq0KCsk7qBeDDUXSwSu8QXqqnrd+fSBm1Tgaex
 ## Shaaloani
 
 ### Longnose Gar  
-Desynth into -> Mythbrine Aethersand  
+Desynth into -> <img src="https://github.com/user-attachments/assets/4b6048c7-b2d2-4290-a63d-9e9861cf70d4" width="28" height="28"> Mythbrine Aethersand  
 Coords -> X: 31.9, Y: 11.3  
 Speed -> Very fast  
 Shadow size -> Large  
