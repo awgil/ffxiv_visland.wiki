@@ -43,7 +43,7 @@ H4sIAAAAAAAACu2YW0/cMBCF/wryc2T5Nh47by20CLW0tFTaXtSHtBiItBvTrLeoQvz3ThLvwraAQMob
 (needs testing. Route v2)  
 Created/updated on 13.7.24
 
-### Ceiba Logs  
+### Ceiba Logs | Royal Maple Sap
 Last Updated: 7.7.24  
 X: 21.6, Y: 9.5
 ```
