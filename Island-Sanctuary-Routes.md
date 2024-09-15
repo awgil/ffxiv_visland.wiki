@@ -1,5 +1,4 @@
 # Presets
-if you find any problems with routes, post something in ffxiv-visland channel on [Discord](https://discord.gg/Zzrcc8kmvy)
 
 
 Standard Practice Used.   
