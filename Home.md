@@ -13,6 +13,8 @@ Dawntrail Routes are inside Botanist, Fisher and Miner Routes.
 
 [Diadem Routes](https://github.com/awgil/ffxiv_visland/wiki/Diadem-Routes)  
 
+[Elemental Shards and Crystals](https://github.com/awgil/ffxiv_visland/wiki/Elemental-Shards-and-Crystals)  
+
 [Endwalker Relic Routes](https://github.com/awgil/ffxiv_visland/wiki/EW-Relics)  
 
 [Fishing Routes](https://github.com/awgil/ffxiv_visland/wiki/Fisher-Routes)  
