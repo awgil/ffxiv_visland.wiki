@@ -19,7 +19,7 @@ Dawntrail Routes are inside Botanist, Fisher and Miner Routes.
 
 [Island Sanctuary Routes](https://github.com/awgil/ffxiv_visland/wiki/Island-Sanctuary-Routes)  
 
-[Miner Achievments](https://github.com/awgil/ffxiv_visland/wiki/Miner-Achievements)  
+[Miner Achievements](https://github.com/awgil/ffxiv_visland/wiki/Miner-Achievements)  
 
 [Miner Routes](https://github.com/awgil/ffxiv_visland/wiki/Miner-Routes)  
 
