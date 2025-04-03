@@ -2,7 +2,7 @@
 ### La Noscea
 [Achievement: Logging the Hours: La Noscea I]
 
-Lower La Noscea [X:32  Y:16]
+Lower La Noscea [X:32  Y:16] (Earth Shard)
 
 Pandora Auto-interact with Gathering nodes + Pandora Quick Gather: Remember item between nodes.
 
@@ -10,7 +10,7 @@ Pandora Auto-interact with Gathering nodes + Pandora Quick Gather: Remember item
 
 [Achievement: Logging the Hours: La Noscea II]
 
-Lower La Noscea [X:33.7 Y:17]
+Lower La Noscea [X:26 Y:22] (Earth Shard)
 
 Pandora Auto-interact with Gathering nodes + Pandora Quick Gather: Remember item between nodes.
 
