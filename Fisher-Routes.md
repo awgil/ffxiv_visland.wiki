@@ -17,9 +17,9 @@ Shadow size -> Small
 H4sIAAAAAAAACu2WUW/TMBDHv4rlF14yk8ROYudt6hiq0KCsk7qBeDDUXSwSu8QXqqnrd+fSBm1Tgaexp7z5zqfz/+6XO2VL3+vG0JIm887d2hrIqYHKtEG7JXlNFhpMSybtXQBdk3uCQbUFMmttaMgJudHfydUrU5NURSSjEX3b+m6N2c70xkGrbU3ma6PblQ2VdbcYcO79kpZxRC+063S9Py703dpbB4GWn7d05oMF6x0tt/SaliLmTPIsiegNLU+yhCUqURH9hEbBFUulEDs0vTPTM1omicTLS720HWZLWf+Q/2ka4wDNiM40VCvrUMJK18FEdOqwQP0NFhaqD30GLpRQT/1Dh8CYBosgm74nAWsJld/8jkPB4SjpvgpU/qbxsJeHcqZgmuF4uo8YjI+dCfD4PDc/Do3yXwf3HPx64t1yaA963tm6nviuLw6tS9+BGcSivEmlYeKbBkkeHL3ehbbwILS3zn37NGnvvLKNucC4eBcdEeF5wXIu/wiEs7go1AjkRYGkhWAizosDEZH1X32PQ+Ypy0X2/DjwpXE+/oFDMlxNxzhUzmIushHHi06HSCTLVcqHfZU+2lcqyZiSXD47EVyO44D8nQgvWCbxl+GYiCz6GcmKkch/nJEvu19jKM9h9gkAAA==
 ```
 
-### Shaaloani
+## Shaaloani
 
-#### Longnose Gar  
+### Longnose Gar  
 Desynth into -> <img src="https://github.com/user-attachments/assets/4b6048c7-b2d2-4290-a63d-9e9861cf70d4" width="28" height="28"> Mythbrine Aethersand  
 Coords -> X: 31.9, Y: 11.3  
 Speed -> Very fast  
