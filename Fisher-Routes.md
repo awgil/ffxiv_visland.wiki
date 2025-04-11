@@ -6,24 +6,36 @@
 
 ## Yak T'el
 
-### Sunlit Prism  
-Updated on: 21.7.24  
-Desynth into -> <img src="https://github.com/user-attachments/assets/8ddba198-4322-4689-ae94-9daa006a1f2b" width="28" height="28"> Sungilt Aethersand
-
+### Sunlit Prism, Speckled Peacock Bass
 Coords -> X: 28.8, Y: 4.7  
-Speed -> Faster  
-Shadow size -> Small  
+
+- Sunlit Prism
+  - Desynth: Sungilt Aethersand
+  - Speed: Faster  
+  - Size: Small  
+- Speckled Peacock Bass
+  - Grand Company Provisioning Missions
+  - Speed: Fast
+  - Size: Large
+
+
 ```
 H4sIAAAAAAAACu2WUW/TMBDHv4rlF14yk8ROYudt6hiq0KCsk7qBeDDUXSwSu8QXqqnrd+fSBm1Tgaexp7z5zqfz/+6XO2VL3+vG0JIm887d2hrIqYHKtEG7JXlNFhpMSybtXQBdk3uCQbUFMmttaMgJudHfydUrU5NURSSjEX3b+m6N2c70xkGrbU3ma6PblQ2VdbcYcO79kpZxRC+063S9Py703dpbB4GWn7d05oMF6x0tt/SaliLmTPIsiegNLU+yhCUqURH9hEbBFUulEDs0vTPTM1omicTLS720HWZLWf+Q/2ka4wDNiM40VCvrUMJK18FEdOqwQP0NFhaqD30GLpRQT/1Dh8CYBosgm74nAWsJld/8jkPB4SjpvgpU/qbxsJeHcqZgmuF4uo8YjI+dCfD4PDc/Do3yXwf3HPx64t1yaA963tm6nviuLw6tS9+BGcSivEmlYeKbBkkeHL3ehbbwILS3zn37NGnvvLKNucC4eBcdEeF5wXIu/wiEs7go1AjkRYGkhWAizosDEZH1X32PQ+Ypy0X2/DjwpXE+/oFDMlxNxzhUzmIushHHi06HSCTLVcqHfZU+2lcqyZiSXD47EVyO44D8nQgvWCbxl+GYiCz6GcmKkch/nJEvu19jKM9h9gkAAA==
 ```
 
 ## Shaaloani
 
-### Longnose Gar  
-Desynth into -> <img src="https://github.com/user-attachments/assets/4b6048c7-b2d2-4290-a63d-9e9861cf70d4" width="28" height="28"> Mythbrine Aethersand  
+### Longnose Gar, Sauger
 Coords -> X: 31.9, Y: 11.3  
-Speed -> Very fast  
-Shadow size -> Large  
+
+- Longnose Gar
+  - Desynth: <img src="https://github.com/user-attachments/assets/4b6048c7-b2d2-4290-a63d-9e9861cf70d4" width="28" height="28"> Mythbrine Aethersand  
+  - Speed: Very fast  
+  - Size: Large
+- Sauger
+  - Grand Company Provisioning Missions
+  - Speed: Fast
+  - Size: Medium
 ```
 H4sIAAAAAAAACu2W32/TMBDH/5XJz8Hyb8d5mzo2VVAYFKlsiAePeoulxC6JQzV1/d9xOke02sZT2Qt5853P9vf8yfmyAR90bUAB3nt353xrLnTzMLsP5U1jnTk1oTTNw7zUugIZuGh8t4qxZ3rtQqNtdXJu29K6uzi30Pcrb11oQfFtAy59a4P1DhQb8BUUnAmYizwDV6B4IwWkmBCcgetoccUglngbLe/M9AwUKAOf9dJ2cScCozHzv0xtXABFXHKpQ3lr3RIUt7pqTQamLphG/wgLG8qP/XLKFKeH/pRiMKaOYk/WOk61UXNb+vUQF8W2TzbdZRBPfVv7MGibBlOn4ekuIhmfOtOG/fHc/NwZM3+T3PPgVxPvlulqouedraqJ7/rk+rR9F0wSG+VNSh0mvq51ny5Iehfahj9Ce+vcN4eb9s4vtjazGIe22VMaAkEuFU84OFRcCTLgUJDwfOTxyjykIAMPBHNE8FAejEGBFd2rD4zVQYlgTl4sktB0z9UIerY+/uOKkBJylONEgEEqEJaPBBiND5Ti/LgvFBtfqL/x4Cp+9f0l7XhIKDiSLPFgCBImRhyvVx6MUsjz4X2SEFOJU79gikJJBTkujnjU2L9fxsEUpIiQRx45hkxgQlO/QBhSut8uRhz/unlgBJXc+7slgsYfqsRDKIgFz8cGfkQG37e/AdtbxS23DAAA
 ```
