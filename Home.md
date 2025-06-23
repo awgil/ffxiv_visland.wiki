@@ -28,3 +28,5 @@ Dawntrail Routes are inside Botanist, Fisher and Miner Routes.
 [Miscellaneous](https://github.com/awgil/ffxiv_visland/wiki/Miscellaneous)  
 
 [Quest Routes](https://github.com/awgil/ffxiv_visland/wiki/Quest-Routes)  
+
+[Occult Crescent](https://github.com/awgil/ffxiv_visland/wiki/Occult-Crescent)
