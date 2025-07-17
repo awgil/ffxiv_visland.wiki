@@ -1,4 +1,4 @@
-# Dawntrail
+# 🌴Dawntrail
 
 ## All routes tested on Viper, itmlvl 742. Higher or lower will yield different hourly gains. **Wrath Required**.
 
