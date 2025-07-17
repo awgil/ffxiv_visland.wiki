@@ -39,7 +39,7 @@ H4sIAAAAAAAACu2YS2/cNhCA/8piTi1AD4ZvUrfCecBt13UdA05c9EB3Ga+AlbiRqAaGsf89kFbaXdeX
 ```
 
 # 🌒Endwalker
-
+## All routes tested on Viper, itmlvl 742. Higher or lower will yield different hourly gains. Wrath Required.
 ### Ovibos Milk - Garlemald, 95/h
 Enable Wrath and the setting Auto Rotation --> Targeting Mode --> Nearest.
 ```
