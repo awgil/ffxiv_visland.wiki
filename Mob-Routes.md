@@ -1,6 +1,6 @@
 # 🌴Dawntrail
 
-## All routes tested on Viper, itmlvl 742. Higher or lower will yield different hourly gains. **Wrath Required**.
+## All routes tested on Viper, itmlvl 742 during patch 7.2. Higher or lower will yield different hourly gains. **Wrath Required**.
 
 ### Silver Lobo Hide - Urqopacha, 113/h
 Enable Wrath and the setting Auto Rotation --> Targeting Mode --> Nearest.
